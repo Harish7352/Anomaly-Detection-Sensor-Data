@@ -1,0 +1,11 @@
+Z-SCORE METHOD
+Precision: 1.000
+Recall: 0.980
+F1: 0.990
+Time: 0.003s
+
+ISOLATION FOREST METHOD
+Precision: 1.000
+Recall: 1.000
+F1: 1.000
+Time: 0.121s
